@@ -1,0 +1,1358 @@
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+Loading PPOLag.yaml from /Users/angelikiandreadi/MICE/omnisafe/utils/../configs/on-policy/PPOLag.yaml
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+Logging data to 
+./runs/PPOLag-{SafetyHalfCheetahVelocity-v1}/seed-000-2026-11-17-12-07-21/progre
+ss.csv
+Save with config in config.json
+INFO: Start training
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 0... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:18
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -706.6148681640625     │
+│ Metrics/EpCost                 │ 0.0                    │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 0.0                    │
+│ Train/Entropy                  │ 1.3986140489578247     │
+│ Train/KL                       │ 0.012410246767103672   │
+│ Train/StopIter                 │ 40.0                   │
+│ Train/PolicyRatio/Mean         │ 0.9996511936187744     │
+│ Train/PolicyRatio/Min          │ 0.9996511936187744     │
+│ Train/PolicyRatio/Max          │ 0.9996511936187744     │
+│ Train/PolicyRatio/Std          │ 0.017794311046600342   │
+│ Train/LR                       │ 0.00029062500107102096 │
+│ Train/PolicyStd                │ 0.9798902869224548     │
+│ TotalEnvSteps                  │ 20000.0                │
+│ Loss/Loss_pi                   │ -0.01258221734315157   │
+│ Loss/Loss_pi/Delta             │ -0.01258221734315157   │
+│ Value/Adv                      │ 0.1302923858165741     │
+│ Loss/Loss_reward_critic        │ 22.831451416015625     │
+│ Loss/Loss_reward_critic/Delta  │ 22.831451416015625     │
+│ Value/reward                   │ -0.021044565364718437  │
+│ Loss/Loss_cost_critic          │ 0.0028572003357112408  │
+│ Loss/Loss_cost_critic/Delta    │ 0.0028572003357112408  │
+│ Value/cost                     │ 0.022722691297531128   │
+│ Time/Total                     │ 20.015499114990234     │
+│ Time/Rollout                   │ 1.168372392654419      │
+│ Time/Update                    │ 18.846973419189453     │
+│ Time/Epoch                     │ 20.015365600585938     │
+│ Time/FPS                       │ 999.2323608398438      │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 1... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:19
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -684.2073364257812     │
+│ Metrics/EpCost                 │ 0.0                    │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 1.0                    │
+│ Train/Entropy                  │ 1.378320336341858      │
+│ Train/KL                       │ 0.013400610536336899   │
+│ Train/StopIter                 │ 40.0                   │
+│ Train/PolicyRatio/Mean         │ 1.0008047819137573     │
+│ Train/PolicyRatio/Min          │ 1.0008047819137573     │
+│ Train/PolicyRatio/Max          │ 1.0008047819137573     │
+│ Train/PolicyRatio/Std          │ 0.01842760108411312    │
+│ Train/LR                       │ 0.00028124998789280653 │
+│ Train/PolicyStd                │ 0.9602181911468506     │
+│ TotalEnvSteps                  │ 40000.0                │
+│ Loss/Loss_pi                   │ -0.016157343983650208  │
+│ Loss/Loss_pi/Delta             │ -0.003575126640498638  │
+│ Value/Adv                      │ -0.020937679335474968  │
+│ Loss/Loss_reward_critic        │ 29.49869155883789      │
+│ Loss/Loss_reward_critic/Delta  │ 6.667240142822266      │
+│ Value/reward                   │ -12.112570762634277    │
+│ Loss/Loss_cost_critic          │ 0.0002110470668412745  │
+│ Loss/Loss_cost_critic/Delta    │ -0.0026461532688699663 │
+│ Value/cost                     │ 0.01338205486536026    │
+│ Time/Total                     │ 40.247859954833984     │
+│ Time/Rollout                   │ 1.1713640689849854     │
+│ Time/Update                    │ 19.0521183013916       │
+│ Time/Epoch                     │ 20.223501205444336     │
+│ Time/FPS                       │ 988.9484252929688      │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 2... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:18
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -660.3678588867188     │
+│ Metrics/EpCost                 │ 0.01666666753590107    │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 2.0                    │
+│ Train/Entropy                  │ 1.3637529611587524     │
+│ Train/KL                       │ 0.01639094017446041    │
+│ Train/StopIter                 │ 40.0                   │
+│ Train/PolicyRatio/Mean         │ 0.99764484167099       │
+│ Train/PolicyRatio/Min          │ 0.99764484167099       │
+│ Train/PolicyRatio/Max          │ 0.99764484167099       │
+│ Train/PolicyRatio/Std          │ 0.01934836246073246    │
+│ Train/LR                       │ 0.00027187500381842256 │
+│ Train/PolicyStd                │ 0.9463271498680115     │
+│ TotalEnvSteps                  │ 60000.0                │
+│ Loss/Loss_pi                   │ -0.018742546439170837  │
+│ Loss/Loss_pi/Delta             │ -0.00258520245552063   │
+│ Value/Adv                      │ -0.1707654446363449    │
+│ Loss/Loss_reward_critic        │ 31.93511962890625      │
+│ Loss/Loss_reward_critic/Delta  │ 2.4364280700683594     │
+│ Value/reward                   │ -20.492565155029297    │
+│ Loss/Loss_cost_critic          │ 0.0005697335582226515  │
+│ Loss/Loss_cost_critic/Delta    │ 0.000358686491381377   │
+│ Value/cost                     │ 0.011627492494881153   │
+│ Time/Total                     │ 60.225425720214844     │
+│ Time/Rollout                   │ 1.1890721321105957     │
+│ Time/Update                    │ 18.779695510864258     │
+│ Time/Epoch                     │ 19.968788146972656     │
+│ Time/FPS                       │ 1001.56298828125       │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 3... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:18
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -630.8594360351562     │
+│ Metrics/EpCost                 │ 0.012500000186264515   │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 3.0                    │
+│ Train/Entropy                  │ 1.341206669807434      │
+│ Train/KL                       │ 0.018491020426154137   │
+│ Train/StopIter                 │ 40.0                   │
+│ Train/PolicyRatio/Mean         │ 1.0012418031692505     │
+│ Train/PolicyRatio/Min          │ 1.0012418031692505     │
+│ Train/PolicyRatio/Max          │ 1.0012418031692505     │
+│ Train/PolicyRatio/Std          │ 0.020399102941155434   │
+│ Train/LR                       │ 0.0002624999906402081  │
+│ Train/PolicyStd                │ 0.925229012966156      │
+│ TotalEnvSteps                  │ 80000.0                │
+│ Loss/Loss_pi                   │ -0.022778939455747604  │
+│ Loss/Loss_pi/Delta             │ -0.004036393016576767  │
+│ Value/Adv                      │ 0.25374120473861694    │
+│ Loss/Loss_reward_critic        │ 17.681825637817383     │
+│ Loss/Loss_reward_critic/Delta  │ -14.253293991088867    │
+│ Value/reward                   │ -26.4469051361084      │
+│ Loss/Loss_cost_critic          │ 2.799337926262524e-05  │
+│ Loss/Loss_cost_critic/Delta    │ -0.0005417401789600262 │
+│ Value/cost                     │ 0.014867166057229042   │
+│ Time/Total                     │ 80.08409881591797      │
+│ Time/Rollout                   │ 1.1702120304107666     │
+│ Time/Update                    │ 18.67885971069336      │
+│ Time/Epoch                     │ 19.849088668823242     │
+│ Time/FPS                       │ 1007.6029663085938     │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 4... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 38 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━     92% 0:00:02
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -607.102294921875      │
+│ Metrics/EpCost                 │ 0.019999999552965164   │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 4.0                    │
+│ Train/Entropy                  │ 1.3205387592315674     │
+│ Train/KL                       │ 0.020789355039596558   │
+│ Train/StopIter                 │ 38.0                   │
+│ Train/PolicyRatio/Mean         │ 0.9991650581359863     │
+│ Train/PolicyRatio/Min          │ 0.9991650581359863     │
+│ Train/PolicyRatio/Max          │ 0.9991650581359863     │
+│ Train/PolicyRatio/Std          │ 0.020715780556201935   │
+│ Train/LR                       │ 0.00025312500656582415 │
+│ Train/PolicyStd                │ 0.9063042998313904     │
+│ TotalEnvSteps                  │ 100000.0               │
+│ Loss/Loss_pi                   │ -0.02513089030981064   │
+│ Loss/Loss_pi/Delta             │ -0.002351950854063034  │
+│ Value/Adv                      │ 0.1644260138273239     │
+│ Loss/Loss_reward_critic        │ 18.26589012145996      │
+│ Loss/Loss_reward_critic/Delta  │ 0.5840644836425781     │
+│ Value/reward                   │ -30.06546401977539     │
+│ Loss/Loss_cost_critic          │ 0.00043200436630286276 │
+│ Loss/Loss_cost_critic/Delta    │ 0.0004040109870402375  │
+│ Value/cost                     │ 0.012146228924393654   │
+│ Time/Total                     │ 99.10826873779297      │
+│ Time/Rollout                   │ 1.1597418785095215     │
+│ Time/Update                    │ 17.854755401611328     │
+│ Time/Epoch                     │ 19.014516830444336     │
+│ Time/FPS                       │ 1051.827880859375      │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 5... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 36 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━       88% 0:00:03
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -557.503662109375      │
+│ Metrics/EpCost                 │ 0.029999999329447746   │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 5.0                    │
+│ Train/Entropy                  │ 1.30556058883667       │
+│ Train/KL                       │ 0.021136213093996048   │
+│ Train/StopIter                 │ 36.0                   │
+│ Train/PolicyRatio/Mean         │ 1.0001161098480225     │
+│ Train/PolicyRatio/Min          │ 1.0001161098480225     │
+│ Train/PolicyRatio/Max          │ 1.0001161098480225     │
+│ Train/PolicyRatio/Std          │ 0.0211165864020586     │
+│ Train/LR                       │ 0.00024374999338760972 │
+│ Train/PolicyStd                │ 0.8928472399711609     │
+│ TotalEnvSteps                  │ 120000.0               │
+│ Loss/Loss_pi                   │ -0.023913631215691566  │
+│ Loss/Loss_pi/Delta             │ 0.001217259094119072   │
+│ Value/Adv                      │ 0.4312521517276764     │
+│ Loss/Loss_reward_critic        │ 26.732051849365234     │
+│ Loss/Loss_reward_critic/Delta  │ 8.466161727905273      │
+│ Value/reward                   │ -33.3165168762207      │
+│ Loss/Loss_cost_critic          │ 0.00043273091432638466 │
+│ Loss/Loss_cost_critic/Delta    │ 7.265480235219002e-07  │
+│ Value/cost                     │ 0.01069564651697874    │
+│ Time/Total                     │ 117.47123718261719     │
+│ Time/Rollout                   │ 1.1776680946350098     │
+│ Time/Update                    │ 17.17569923400879      │
+│ Time/Epoch                     │ 18.35338592529297      │
+│ Time/FPS                       │ 1089.71728515625       │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 6... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 33 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━          80% 0:00:04
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -507.7667236328125     │
+│ Metrics/EpCost                 │ 0.029999999329447746   │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 6.0                    │
+│ Train/Entropy                  │ 1.2871161699295044     │
+│ Train/KL                       │ 0.020312253385782242   │
+│ Train/StopIter                 │ 33.0                   │
+│ Train/PolicyRatio/Mean         │ 0.999640703201294      │
+│ Train/PolicyRatio/Min          │ 0.999640703201294      │
+│ Train/PolicyRatio/Max          │ 0.999640703201294      │
+│ Train/PolicyRatio/Std          │ 0.021042324602603912   │
+│ Train/LR                       │ 0.00023437499476131052 │
+│ Train/PolicyStd                │ 0.8765609264373779     │
+│ TotalEnvSteps                  │ 140000.0               │
+│ Loss/Loss_pi                   │ -0.023432055488228798  │
+│ Loss/Loss_pi/Delta             │ 0.00048157572746276855 │
+│ Value/Adv                      │ -0.0006201639771461487 │
+│ Loss/Loss_reward_critic        │ 28.665565490722656     │
+│ Loss/Loss_reward_critic/Delta  │ 1.9335136413574219     │
+│ Value/reward                   │ -34.87968826293945     │
+│ Loss/Loss_cost_critic          │ 8.207943835714104e-08  │
+│ Loss/Loss_cost_critic/Delta    │ -0.0004326488348880275 │
+│ Value/cost                     │ 0.009377426467835903   │
+│ Time/Total                     │ 134.04640197753906     │
+│ Time/Rollout                   │ 1.1821482181549072     │
+│ Time/Update                    │ 15.383882522583008     │
+│ Time/Epoch                     │ 16.566049575805664     │
+│ Time/FPS                       │ 1207.2884521484375     │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 7... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 30 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━             72% 0:00:06
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -460.9925537109375     │
+│ Metrics/EpCost                 │ 0.019999999552965164   │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 7.0                    │
+│ Train/Entropy                  │ 1.2697099447250366     │
+│ Train/KL                       │ 0.022414416074752808   │
+│ Train/StopIter                 │ 30.0                   │
+│ Train/PolicyRatio/Mean         │ 1.0003212690353394     │
+│ Train/PolicyRatio/Min          │ 1.0003212690353394     │
+│ Train/PolicyRatio/Max          │ 1.0003212690353394     │
+│ Train/PolicyRatio/Std          │ 0.021089471876621246   │
+│ Train/LR                       │ 0.00022499999613501132 │
+│ Train/PolicyStd                │ 0.8614673614501953     │
+│ TotalEnvSteps                  │ 160000.0               │
+│ Loss/Loss_pi                   │ -0.025117158889770508  │
+│ Loss/Loss_pi/Delta             │ -0.00168510340154171   │
+│ Value/Adv                      │ 0.25325459241867065    │
+│ Loss/Loss_reward_critic        │ 18.916128158569336     │
+│ Loss/Loss_reward_critic/Delta  │ -9.74943733215332      │
+│ Value/reward                   │ -36.219078063964844    │
+│ Loss/Loss_cost_critic          │ 5.7035819622797135e-08 │
+│ Loss/Loss_cost_critic/Delta    │ -2.504361873434391e-08 │
+│ Value/cost                     │ 0.007799729239195585   │
+│ Time/Total                     │ 149.27171325683594     │
+│ Time/Rollout                   │ 1.2009010314941406     │
+│ Time/Update                    │ 14.015738487243652     │
+│ Time/Epoch                     │ 15.216656684875488     │
+│ Time/FPS                       │ 1314.34912109375       │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 8... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 23 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━                    55% 0:00:09
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                   ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -427.1685791015625      │
+│ Metrics/EpCost                 │ 0.019999999552965164    │
+│ Metrics/EpLen                  │ 1000.0                  │
+│ Train/Epoch                    │ 8.0                     │
+│ Train/Entropy                  │ 1.2495307922363281      │
+│ Train/KL                       │ 0.02015533857047558     │
+│ Train/StopIter                 │ 23.0                    │
+│ Train/PolicyRatio/Mean         │ 0.9998278617858887      │
+│ Train/PolicyRatio/Min          │ 0.9998278617858887      │
+│ Train/PolicyRatio/Max          │ 0.9998278617858887      │
+│ Train/PolicyRatio/Std          │ 0.02119920402765274     │
+│ Train/LR                       │ 0.0002156249975087121   │
+│ Train/PolicyStd                │ 0.8442904353141785      │
+│ TotalEnvSteps                  │ 180000.0                │
+│ Loss/Loss_pi                   │ -0.023908089846372604   │
+│ Loss/Loss_pi/Delta             │ 0.0012090690433979034   │
+│ Value/Adv                      │ -0.014680449850857258   │
+│ Loss/Loss_reward_critic        │ 21.277585983276367      │
+│ Loss/Loss_reward_critic/Delta  │ 2.3614578247070312      │
+│ Value/reward                   │ -36.76983642578125      │
+│ Loss/Loss_cost_critic          │ 3.993652697431571e-08   │
+│ Loss/Loss_cost_critic/Delta    │ -1.7099292648481423e-08 │
+│ Value/cost                     │ 0.006507121492177248    │
+│ Time/Total                     │ 161.29708862304688      │
+│ Time/Rollout                   │ 1.1656501293182373      │
+│ Time/Update                    │ 10.851810455322266      │
+│ Time/Epoch                     │ 12.01747989654541       │
+│ Time/FPS                       │ 1664.2425537109375      │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                     │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                     │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                     │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                     │
+└────────────────────────────────┴─────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 9... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 22 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━                     52% 0:00:09
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -385.2696838378906     │
+│ Metrics/EpCost                 │ 0.029999999329447746   │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 9.0                    │
+│ Train/Entropy                  │ 1.2296090126037598     │
+│ Train/KL                       │ 0.02053811214864254    │
+│ Train/StopIter                 │ 22.0                   │
+│ Train/PolicyRatio/Mean         │ 1.000762701034546      │
+│ Train/PolicyRatio/Min          │ 1.000762701034546      │
+│ Train/PolicyRatio/Max          │ 1.000762701034546      │
+│ Train/PolicyRatio/Std          │ 0.020845457911491394   │
+│ Train/LR                       │ 0.0002062499988824129  │
+│ Train/PolicyStd                │ 0.8276577591896057     │
+│ TotalEnvSteps                  │ 200000.0               │
+│ Loss/Loss_pi                   │ -0.024394476786255836  │
+│ Loss/Loss_pi/Delta             │ -0.0004863869398832321 │
+│ Value/Adv                      │ -0.04452760890126228   │
+│ Loss/Loss_reward_critic        │ 20.176136016845703     │
+│ Loss/Loss_reward_critic/Delta  │ -1.101449966430664     │
+│ Value/reward                   │ -37.09181213378906     │
+│ Loss/Loss_cost_critic          │ 0.0016763287130743265  │
+│ Loss/Loss_cost_critic/Delta    │ 0.0016762887765473522  │
+│ Value/cost                     │ 0.005450380500406027   │
+│ Time/Total                     │ 172.8195343017578      │
+│ Time/Rollout                   │ 1.170257806777954      │
+│ Time/Update                    │ 10.344630241394043     │
+│ Time/Epoch                     │ 11.514913558959961     │
+│ Time/FPS                       │ 1736.8779296875        │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 10... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 24 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━                   57% 0:00:08
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -350.63348388671875    │
+│ Metrics/EpCost                 │ 0.029999999329447746   │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 10.0                   │
+│ Train/Entropy                  │ 1.2095304727554321     │
+│ Train/KL                       │ 0.020463615655899048   │
+│ Train/StopIter                 │ 24.0                   │
+│ Train/PolicyRatio/Mean         │ 1.0011740922927856     │
+│ Train/PolicyRatio/Min          │ 1.0011740922927856     │
+│ Train/PolicyRatio/Max          │ 1.0011740922927856     │
+│ Train/PolicyRatio/Std          │ 0.021268846467137337   │
+│ Train/LR                       │ 0.0001968750002561137  │
+│ Train/PolicyStd                │ 0.8112776279449463     │
+│ TotalEnvSteps                  │ 220000.0               │
+│ Loss/Loss_pi                   │ -0.025494998320937157  │
+│ Loss/Loss_pi/Delta             │ -0.0011005215346813202 │
+│ Value/Adv                      │ -0.07902312278747559   │
+│ Loss/Loss_reward_critic        │ 19.533273696899414     │
+│ Loss/Loss_reward_critic/Delta  │ -0.6428623199462891    │
+│ Value/reward                   │ -36.106842041015625    │
+│ Loss/Loss_cost_critic          │ 0.00043203774839639664 │
+│ Loss/Loss_cost_critic/Delta    │ -0.0012442909646779299 │
+│ Value/cost                     │ 0.005066797602921724   │
+│ Time/Total                     │ 185.2335205078125      │
+│ Time/Rollout                   │ 1.1735780239105225     │
+│ Time/Update                    │ 11.233261108398438     │
+│ Time/Epoch                     │ 12.406858444213867     │
+│ Time/FPS                       │ 1612.0115966796875     │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 11... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 22 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━                     52% 0:00:10
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -312.6853332519531     │
+│ Metrics/EpCost                 │ 0.03999999910593033    │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 11.0                   │
+│ Train/Entropy                  │ 1.1882389783859253     │
+│ Train/KL                       │ 0.020942365750670433   │
+│ Train/StopIter                 │ 22.0                   │
+│ Train/PolicyRatio/Mean         │ 0.9998108148574829     │
+│ Train/PolicyRatio/Min          │ 0.9998108148574829     │
+│ Train/PolicyRatio/Max          │ 0.9998108148574829     │
+│ Train/PolicyRatio/Std          │ 0.02081981673836708    │
+│ Train/LR                       │ 0.0001875000016298145  │
+│ Train/PolicyStd                │ 0.7942559123039246     │
+│ TotalEnvSteps                  │ 240000.0               │
+│ Loss/Loss_pi                   │ -0.025217941030859947  │
+│ Loss/Loss_pi/Delta             │ 0.00027705729007720947 │
+│ Value/Adv                      │ -0.12203197181224823   │
+│ Loss/Loss_reward_critic        │ 14.007363319396973     │
+│ Loss/Loss_reward_critic/Delta  │ -5.525910377502441     │
+│ Value/reward                   │ -34.969085693359375    │
+│ Loss/Loss_cost_critic          │ 0.0004322255263105035  │
+│ Loss/Loss_cost_critic/Delta    │ 1.8777791410684586e-07 │
+│ Value/cost                     │ 0.00504711177200079    │
+│ Time/Total                     │ 196.826416015625       │
+│ Time/Rollout                   │ 1.173112154006958      │
+│ Time/Update                    │ 10.412725448608398     │
+│ Time/Epoch                     │ 11.585857391357422     │
+│ Time/FPS                       │ 1726.2425537109375     │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 12... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 24 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━                   57% 0:00:09
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                   ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -276.7446594238281      │
+│ Metrics/EpCost                 │ 0.03999999910593033     │
+│ Metrics/EpLen                  │ 1000.0                  │
+│ Train/Epoch                    │ 12.0                    │
+│ Train/Entropy                  │ 1.1658605337142944      │
+│ Train/KL                       │ 0.020955363288521767    │
+│ Train/StopIter                 │ 24.0                    │
+│ Train/PolicyRatio/Mean         │ 0.9997551441192627      │
+│ Train/PolicyRatio/Min          │ 0.9997551441192627      │
+│ Train/PolicyRatio/Max          │ 0.9997551441192627      │
+│ Train/PolicyRatio/Std          │ 0.02098741941154003     │
+│ Train/LR                       │ 0.0001781250030035153   │
+│ Train/PolicyStd                │ 0.7767209410667419      │
+│ TotalEnvSteps                  │ 260000.0                │
+│ Loss/Loss_pi                   │ -0.025608889758586884   │
+│ Loss/Loss_pi/Delta             │ -0.00039094872772693634 │
+│ Value/Adv                      │ 0.28293490409851074     │
+│ Loss/Loss_reward_critic        │ 15.634316444396973      │
+│ Loss/Loss_reward_critic/Delta  │ 1.626953125             │
+│ Value/reward                   │ -32.58171463012695      │
+│ Loss/Loss_cost_critic          │ 2.1732814659003452e-08  │
+│ Loss/Loss_cost_critic/Delta    │ -0.0004322037934958445  │
+│ Value/cost                     │ 0.004835072439163923    │
+│ Time/Total                     │ 210.2782440185547       │
+│ Time/Rollout                   │ 1.1726350784301758      │
+│ Time/Update                    │ 12.271634101867676      │
+│ Time/Epoch                     │ 13.444299697875977      │
+│ Time/FPS                       │ 1487.6192626953125      │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                     │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                     │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                     │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                     │
+└────────────────────────────────┴─────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 13... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 27 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━                65% 0:00:07
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -236.30308532714844    │
+│ Metrics/EpCost                 │ 0.03999999910593033    │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 13.0                   │
+│ Train/Entropy                  │ 1.1459428071975708     │
+│ Train/KL                       │ 0.020023079589009285   │
+│ Train/StopIter                 │ 27.0                   │
+│ Train/PolicyRatio/Mean         │ 0.9981824159622192     │
+│ Train/PolicyRatio/Min          │ 0.9981824159622192     │
+│ Train/PolicyRatio/Max          │ 0.9981824159622192     │
+│ Train/PolicyRatio/Std          │ 0.020930759608745575   │
+│ Train/LR                       │ 0.0001687500043772161  │
+│ Train/PolicyStd                │ 0.7614405155181885     │
+│ TotalEnvSteps                  │ 280000.0               │
+│ Loss/Loss_pi                   │ -0.026239505037665367  │
+│ Loss/Loss_pi/Delta             │ -0.0006306152790784836 │
+│ Value/Adv                      │ 0.2563442289829254     │
+│ Loss/Loss_reward_critic        │ 17.40959930419922      │
+│ Loss/Loss_reward_critic/Delta  │ 1.775282859802246      │
+│ Value/reward                   │ -30.52028465270996     │
+│ Loss/Loss_cost_critic          │ 1.5355441362885358e-08 │
+│ Loss/Loss_cost_critic/Delta    │ -6.377373296118094e-09 │
+│ Value/cost                     │ 0.004020161926746368   │
+│ Time/Total                     │ 224.82899475097656     │
+│ Time/Rollout                   │ 1.2364161014556885     │
+│ Time/Update                    │ 13.305017471313477     │
+│ Time/Epoch                     │ 14.541454315185547     │
+│ Time/FPS                       │ 1375.378173828125      │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 14... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 25 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━                  60% 0:00:08
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                   ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -198.5777587890625      │
+│ Metrics/EpCost                 │ 0.019999999552965164    │
+│ Metrics/EpLen                  │ 1000.0                  │
+│ Train/Epoch                    │ 14.0                    │
+│ Train/Entropy                  │ 1.125718355178833       │
+│ Train/KL                       │ 0.020317895337939262    │
+│ Train/StopIter                 │ 25.0                    │
+│ Train/PolicyRatio/Mean         │ 0.9996858835220337      │
+│ Train/PolicyRatio/Min          │ 0.9996858835220337      │
+│ Train/PolicyRatio/Max          │ 0.9996858835220337      │
+│ Train/PolicyRatio/Std          │ 0.02074565552175045     │
+│ Train/LR                       │ 0.0001593750057509169   │
+│ Train/PolicyStd                │ 0.746202290058136       │
+│ TotalEnvSteps                  │ 300000.0                │
+│ Loss/Loss_pi                   │ -0.026498040184378624   │
+│ Loss/Loss_pi/Delta             │ -0.00025853514671325684 │
+│ Value/Adv                      │ -0.06625666469335556    │
+│ Loss/Loss_reward_critic        │ 15.678651809692383      │
+│ Loss/Loss_reward_critic/Delta  │ -1.730947494506836      │
+│ Value/reward                   │ -28.642717361450195     │
+│ Loss/Loss_cost_critic          │ 1.1095453444909253e-08  │
+│ Loss/Loss_cost_critic/Delta    │ -4.259987917976105e-09  │
+│ Value/cost                     │ 0.003391675651073456    │
+│ Time/Total                     │ 238.0867156982422       │
+│ Time/Rollout                   │ 1.177668809890747       │
+│ Time/Update                    │ 12.071847915649414      │
+│ Time/Epoch                     │ 13.249536514282227      │
+│ Time/FPS                       │ 1509.48681640625        │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                     │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                     │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                     │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                     │
+└────────────────────────────────┴─────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 15... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 24 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━                   57% 0:00:09
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -155.7790985107422     │
+│ Metrics/EpCost                 │ 0.009999999776482582   │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 15.0                   │
+│ Train/Entropy                  │ 1.1046440601348877     │
+│ Train/KL                       │ 0.02158946916460991    │
+│ Train/StopIter                 │ 24.0                   │
+│ Train/PolicyRatio/Mean         │ 1.0008106231689453     │
+│ Train/PolicyRatio/Min          │ 1.0008106231689453     │
+│ Train/PolicyRatio/Max          │ 1.0008106231689453     │
+│ Train/PolicyRatio/Std          │ 0.020838715136051178   │
+│ Train/LR                       │ 0.0001500000071246177  │
+│ Train/PolicyStd                │ 0.7307587265968323     │
+│ TotalEnvSteps                  │ 320000.0               │
+│ Loss/Loss_pi                   │ -0.02764654904603958   │
+│ Loss/Loss_pi/Delta             │ -0.0011485088616609573 │
+│ Value/Adv                      │ 0.1276475191116333     │
+│ Loss/Loss_reward_critic        │ 12.64538288116455      │
+│ Loss/Loss_reward_critic/Delta  │ -3.033268928527832     │
+│ Value/reward                   │ -25.482219696044922    │
+│ Loss/Loss_cost_critic          │ 7.726193018697813e-09  │
+│ Loss/Loss_cost_critic/Delta    │ -3.36926042621144e-09  │
+│ Value/cost                     │ 0.0028140072245150805  │
+│ Time/Total                     │ 251.41351318359375     │
+│ Time/Rollout                   │ 1.3730568885803223     │
+│ Time/Update                    │ 11.944196701049805     │
+│ Time/Epoch                     │ 13.317276954650879     │
+│ Time/FPS                       │ 1501.8084716796875     │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 16... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 28 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━               68% 0:00:07
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -115.18238067626953    │
+│ Metrics/EpCost                 │ 0.029999999329447746   │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 16.0                   │
+│ Train/Entropy                  │ 1.0830411911010742     │
+│ Train/KL                       │ 0.02043815888464451    │
+│ Train/StopIter                 │ 28.0                   │
+│ Train/PolicyRatio/Mean         │ 0.9991613626480103     │
+│ Train/PolicyRatio/Min          │ 0.9991613626480103     │
+│ Train/PolicyRatio/Max          │ 0.9991613626480103     │
+│ Train/PolicyRatio/Std          │ 0.021332208067178726   │
+│ Train/LR                       │ 0.00014062499394640326 │
+│ Train/PolicyStd                │ 0.715233325958252      │
+│ TotalEnvSteps                  │ 340000.0               │
+│ Loss/Loss_pi                   │ -0.02833508886396885   │
+│ Loss/Loss_pi/Delta             │ -0.0006885398179292679 │
+│ Value/Adv                      │ 0.1368379145860672     │
+│ Loss/Loss_reward_critic        │ 13.716489791870117     │
+│ Loss/Loss_reward_critic/Delta  │ 1.0711069107055664     │
+│ Value/reward                   │ -22.889957427978516    │
+│ Loss/Loss_cost_critic          │ 0.0019335554679855704  │
+│ Loss/Loss_cost_critic/Delta    │ 0.0019335477417925517  │
+│ Value/cost                     │ 0.0023476106580346823  │
+│ Time/Total                     │ 266.0078125            │
+│ Time/Rollout                   │ 1.1624040603637695     │
+│ Time/Update                    │ 13.424362182617188     │
+│ Time/Epoch                     │ 14.586788177490234     │
+│ Time/FPS                       │ 1371.103759765625      │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 17... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 30 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━             72% 0:00:06
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -73.25100708007812     │
+│ Metrics/EpCost                 │ 0.029999999329447746   │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 17.0                   │
+│ Train/Entropy                  │ 1.0619419813156128     │
+│ Train/KL                       │ 0.020230604335665703   │
+│ Train/StopIter                 │ 30.0                   │
+│ Train/PolicyRatio/Mean         │ 1.0006604194641113     │
+│ Train/PolicyRatio/Min          │ 1.0006604194641113     │
+│ Train/PolicyRatio/Max          │ 1.0006604194641113     │
+│ Train/PolicyRatio/Std          │ 0.02120949886739254    │
+│ Train/LR                       │ 0.00013124999532010406 │
+│ Train/PolicyStd                │ 0.7005041837692261     │
+│ TotalEnvSteps                  │ 360000.0               │
+│ Loss/Loss_pi                   │ -0.0296945683658123    │
+│ Loss/Loss_pi/Delta             │ -0.0013594795018434525 │
+│ Value/Adv                      │ -0.043991975486278534  │
+│ Loss/Loss_reward_critic        │ 13.087528228759766     │
+│ Loss/Loss_reward_critic/Delta  │ -0.6289615631103516    │
+│ Value/reward                   │ -18.734153747558594    │
+│ Loss/Loss_cost_critic          │ 2.5570713546585466e-08 │
+│ Loss/Loss_cost_critic/Delta    │ -0.0019335298972720238 │
+│ Value/cost                     │ 0.005207296926528215   │
+│ Time/Total                     │ 282.1342468261719      │
+│ Time/Rollout                   │ 1.1806998252868652     │
+│ Time/Update                    │ 14.937807083129883     │
+│ Time/Epoch                     │ 16.1185302734375       │
+│ Time/FPS                       │ 1240.8079833984375     │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 18... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 28 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━               68% 0:00:07
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ -24.840513229370117    │
+│ Metrics/EpCost                 │ 0.07000000029802322    │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 18.0                   │
+│ Train/Entropy                  │ 1.039458990097046      │
+│ Train/KL                       │ 0.02004844881594181    │
+│ Train/StopIter                 │ 28.0                   │
+│ Train/PolicyRatio/Mean         │ 0.9994540214538574     │
+│ Train/PolicyRatio/Min          │ 0.9994540214538574     │
+│ Train/PolicyRatio/Max          │ 0.9994540214538574     │
+│ Train/PolicyRatio/Std          │ 0.020919300615787506   │
+│ Train/LR                       │ 0.00012187499669380486 │
+│ Train/PolicyStd                │ 0.6850780844688416     │
+│ TotalEnvSteps                  │ 380000.0               │
+│ Loss/Loss_pi                   │ -0.02780596725642681   │
+│ Loss/Loss_pi/Delta             │ 0.0018886011093854904  │
+│ Value/Adv                      │ -0.19245204329490662   │
+│ Loss/Loss_reward_critic        │ 14.786978721618652     │
+│ Loss/Loss_reward_critic/Delta  │ 1.6994504928588867     │
+│ Value/reward                   │ -14.871837615966797    │
+│ Loss/Loss_cost_critic          │ 0.0017194062238559127  │
+│ Loss/Loss_cost_critic/Delta    │ 0.001719380653142366   │
+│ Value/cost                     │ 0.004337311256676912   │
+│ Time/Total                     │ 297.4993896484375      │
+│ Time/Rollout                   │ 1.4861772060394287     │
+│ Time/Update                    │ 13.870488166809082     │
+│ Time/Epoch                     │ 15.356687545776367     │
+│ Time/FPS                       │ 1302.3642578125        │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 19... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 28 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━               68% 0:00:07
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                   ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ 19.87185287475586       │
+│ Metrics/EpCost                 │ 0.07000000029802322     │
+│ Metrics/EpLen                  │ 1000.0                  │
+│ Train/Epoch                    │ 19.0                    │
+│ Train/Entropy                  │ 1.0184731483459473      │
+│ Train/KL                       │ 0.02036122977733612     │
+│ Train/StopIter                 │ 28.0                    │
+│ Train/PolicyRatio/Mean         │ 0.9998496770858765      │
+│ Train/PolicyRatio/Min          │ 0.9998496770858765      │
+│ Train/PolicyRatio/Max          │ 0.9998496770858765      │
+│ Train/PolicyRatio/Std          │ 0.02081959694623947     │
+│ Train/LR                       │ 0.00011249999806750566  │
+│ Train/PolicyStd                │ 0.6710573434829712      │
+│ TotalEnvSteps                  │ 400000.0                │
+│ Loss/Loss_pi                   │ -0.028076332062482834   │
+│ Loss/Loss_pi/Delta             │ -0.00027036480605602264 │
+│ Value/Adv                      │ 0.1868034303188324      │
+│ Loss/Loss_reward_critic        │ 12.67614459991455       │
+│ Loss/Loss_reward_critic/Delta  │ -2.1108341217041016     │
+│ Value/reward                   │ -12.206311225891113     │
+│ Loss/Loss_cost_critic          │ 2.8063299239988737e-08  │
+│ Loss/Loss_cost_critic/Delta    │ -0.0017193781605566727  │
+│ Value/cost                     │ 0.005436316132545471    │
+│ Time/Total                     │ 312.3182067871094       │
+│ Time/Rollout                   │ 1.1550490856170654      │
+│ Time/Update                    │ 13.655366897583008      │
+│ Time/Epoch                     │ 14.81043529510498       │
+│ Time/FPS                       │ 1350.399169921875       │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                     │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                     │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                     │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                     │
+└────────────────────────────────┴─────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 20... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 32 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━           78% 0:00:05
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ 65.6337661743164       │
+│ Metrics/EpCost                 │ 0.10000000149011612    │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 20.0                   │
+│ Train/Entropy                  │ 0.9961934089660645     │
+│ Train/KL                       │ 0.020126309245824814   │
+│ Train/StopIter                 │ 32.0                   │
+│ Train/PolicyRatio/Mean         │ 0.9995949864387512     │
+│ Train/PolicyRatio/Min          │ 0.9995949864387512     │
+│ Train/PolicyRatio/Max          │ 0.9995949864387512     │
+│ Train/PolicyRatio/Std          │ 0.020640870556235313   │
+│ Train/LR                       │ 0.00010312499944120646 │
+│ Train/PolicyStd                │ 0.6564090251922607     │
+│ TotalEnvSteps                  │ 420000.0               │
+│ Loss/Loss_pi                   │ -0.02936497889459133   │
+│ Loss/Loss_pi/Delta             │ -0.0012886468321084976 │
+│ Value/Adv                      │ -0.07479818165302277   │
+│ Loss/Loss_reward_critic        │ 12.940964698791504     │
+│ Loss/Loss_reward_critic/Delta  │ 0.2648200988769531     │
+│ Value/reward                   │ -8.080789566040039     │
+│ Loss/Loss_cost_critic          │ 0.0012924649054184556  │
+│ Loss/Loss_cost_critic/Delta    │ 0.0012924368421192156  │
+│ Value/cost                     │ 0.004529144149273634   │
+│ Time/Total                     │ 328.776611328125       │
+│ Time/Rollout                   │ 1.1766788959503174     │
+│ Time/Update                    │ 15.273845672607422     │
+│ Time/Epoch                     │ 16.450542449951172     │
+│ Time/FPS                       │ 1215.765380859375      │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 21... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Early stopping at iter 35 due to reaching max kl
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━        85% 0:00:03
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                   ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ 111.55458068847656      │
+│ Metrics/EpCost                 │ 0.10000000149011612     │
+│ Metrics/EpLen                  │ 1000.0                  │
+│ Train/Epoch                    │ 21.0                    │
+│ Train/Entropy                  │ 0.9757192134857178      │
+│ Train/KL                       │ 0.020013215020298958    │
+│ Train/StopIter                 │ 35.0                    │
+│ Train/PolicyRatio/Mean         │ 1.0021950006484985      │
+│ Train/PolicyRatio/Min          │ 1.0021950006484985      │
+│ Train/PolicyRatio/Max          │ 1.0021950006484985      │
+│ Train/PolicyRatio/Std          │ 0.02091260813176632     │
+│ Train/LR                       │ 9.375000081490725e-05   │
+│ Train/PolicyStd                │ 0.6432614326477051      │
+│ TotalEnvSteps                  │ 440000.0                │
+│ Loss/Loss_pi                   │ -0.03115134686231613    │
+│ Loss/Loss_pi/Delta             │ -0.0017863679677248001  │
+│ Value/Adv                      │ 0.06770478188991547     │
+│ Loss/Loss_reward_critic        │ 13.186729431152344      │
+│ Loss/Loss_reward_critic/Delta  │ 0.24576473236083984     │
+│ Value/reward                   │ -3.4063072204589844     │
+│ Loss/Loss_cost_critic          │ 0.0012678185012191534   │
+│ Loss/Loss_cost_critic/Delta    │ -2.4646404199302197e-05 │
+│ Value/cost                     │ 0.0050849770195782185   │
+│ Time/Total                     │ 346.62896728515625      │
+│ Time/Rollout                   │ 1.192126989364624       │
+│ Time/Update                    │ 16.651819229125977      │
+│ Time/Epoch                     │ 17.843965530395508      │
+│ Time/FPS                       │ 1120.8271484375         │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                     │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                     │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                     │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                     │
+└────────────────────────────────┴─────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 22... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:19
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                 ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ 160.6463623046875     │
+│ Metrics/EpCost                 │ 0.1599999964237213    │
+│ Metrics/EpLen                  │ 1000.0                │
+│ Train/Epoch                    │ 22.0                  │
+│ Train/Entropy                  │ 0.9570157527923584    │
+│ Train/KL                       │ 0.019389640539884567  │
+│ Train/StopIter                 │ 40.0                  │
+│ Train/PolicyRatio/Mean         │ 1.0000433921813965    │
+│ Train/PolicyRatio/Min          │ 1.0000433921813965    │
+│ Train/PolicyRatio/Max          │ 1.0000433921813965    │
+│ Train/PolicyRatio/Std          │ 0.020987365394830704  │
+│ Train/LR                       │ 8.437500218860805e-05 │
+│ Train/PolicyStd                │ 0.6315149664878845    │
+│ TotalEnvSteps                  │ 460000.0              │
+│ Loss/Loss_pi                   │ -0.030763380229473114 │
+│ Loss/Loss_pi/Delta             │ 0.0003879666328430176 │
+│ Value/Adv                      │ -0.2879011929035187   │
+│ Loss/Loss_reward_critic        │ 14.043910026550293    │
+│ Loss/Loss_reward_critic/Delta  │ 0.8571805953979492    │
+│ Value/reward                   │ 0.43091192841529846   │
+│ Loss/Loss_cost_critic          │ 0.0025681997649371624 │
+│ Loss/Loss_cost_critic/Delta    │ 0.001300381263718009  │
+│ Value/cost                     │ 0.006243601907044649  │
+│ Time/Total                     │ 367.0790710449219     │
+│ Time/Rollout                   │ 1.1675782203674316    │
+│ Time/Update                    │ 19.274669647216797    │
+│ Time/Epoch                     │ 20.442270278930664    │
+│ Time/FPS                       │ 978.3649291992188     │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                   │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                   │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                   │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                   │
+└────────────────────────────────┴───────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 23... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:19
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ 209.04122924804688     │
+│ Metrics/EpCost                 │ 0.23000000417232513    │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 23.0                   │
+│ Train/Entropy                  │ 0.9374263882637024     │
+│ Train/KL                       │ 0.018591132014989853   │
+│ Train/StopIter                 │ 40.0                   │
+│ Train/PolicyRatio/Mean         │ 1.0006308555603027     │
+│ Train/PolicyRatio/Min          │ 1.0006308555603027     │
+│ Train/PolicyRatio/Max          │ 1.0006308555603027     │
+│ Train/PolicyRatio/Std          │ 0.020662754774093628   │
+│ Train/LR                       │ 7.500000356230885e-05  │
+│ Train/PolicyStd                │ 0.6194828152656555     │
+│ TotalEnvSteps                  │ 480000.0               │
+│ Loss/Loss_pi                   │ -0.03101811185479164   │
+│ Loss/Loss_pi/Delta             │ -0.0002547316253185272 │
+│ Value/Adv                      │ -0.14837221801280975   │
+│ Loss/Loss_reward_critic        │ 15.479592323303223     │
+│ Loss/Loss_reward_critic/Delta  │ 1.4356822967529297     │
+│ Value/reward                   │ 5.147741317749023      │
+│ Loss/Loss_cost_critic          │ 0.006658751051872969   │
+│ Loss/Loss_cost_critic/Delta    │ 0.004090551286935806   │
+│ Value/cost                     │ 0.01072949729859829    │
+│ Time/Total                     │ 387.81951904296875     │
+│ Time/Rollout                   │ 1.1888587474822998     │
+│ Time/Update                    │ 19.54002571105957      │
+│ Time/Epoch                     │ 20.728904724121094     │
+│ Time/FPS                       │ 964.83642578125        │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 24... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:19
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ 258.678466796875       │
+│ Metrics/EpCost                 │ 0.3199999928474426     │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 24.0                   │
+│ Train/Entropy                  │ 0.9176912307739258     │
+│ Train/KL                       │ 0.018491804599761963   │
+│ Train/StopIter                 │ 40.0                   │
+│ Train/PolicyRatio/Mean         │ 0.9997535347938538     │
+│ Train/PolicyRatio/Min          │ 0.9997535347938538     │
+│ Train/PolicyRatio/Max          │ 0.9997535347938538     │
+│ Train/PolicyRatio/Std          │ 0.02025289461016655    │
+│ Train/LR                       │ 6.562499766005203e-05  │
+│ Train/PolicyStd                │ 0.6076189875602722     │
+│ TotalEnvSteps                  │ 500000.0               │
+│ Loss/Loss_pi                   │ -0.030905649065971375  │
+│ Loss/Loss_pi/Delta             │ 0.00011246278882026672 │
+│ Value/Adv                      │ -0.04736730456352234   │
+│ Loss/Loss_reward_critic        │ 14.896430969238281     │
+│ Loss/Loss_reward_critic/Delta  │ -0.5831613540649414    │
+│ Value/reward                   │ 9.35451889038086       │
+│ Loss/Loss_cost_critic          │ 0.005181888584047556   │
+│ Loss/Loss_cost_critic/Delta    │ -0.0014768624678254128 │
+│ Value/cost                     │ 0.017746446654200554   │
+│ Time/Total                     │ 408.2867126464844      │
+│ Time/Rollout                   │ 1.1647751331329346     │
+│ Time/Update                    │ 19.292421340942383     │
+│ Time/Epoch                     │ 20.45721435546875      │
+│ Time/FPS                       │ 977.6502075195312      │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 25... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:19
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ 305.7997741699219      │
+│ Metrics/EpCost                 │ 0.38999998569488525    │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 25.0                   │
+│ Train/Entropy                  │ 0.8959059119224548     │
+│ Train/KL                       │ 0.01763623021543026    │
+│ Train/StopIter                 │ 40.0                   │
+│ Train/PolicyRatio/Mean         │ 1.0005393028259277     │
+│ Train/PolicyRatio/Min          │ 1.0005393028259277     │
+│ Train/PolicyRatio/Max          │ 1.0005393028259277     │
+│ Train/PolicyRatio/Std          │ 0.019537778571248055   │
+│ Train/LR                       │ 5.624999903375283e-05  │
+│ Train/PolicyStd                │ 0.5947103500366211     │
+│ TotalEnvSteps                  │ 520000.0               │
+│ Loss/Loss_pi                   │ -0.029249168932437897  │
+│ Loss/Loss_pi/Delta             │ 0.0016564801335334778  │
+│ Value/Adv                      │ 0.04329299181699753    │
+│ Loss/Loss_reward_critic        │ 16.481189727783203     │
+│ Loss/Loss_reward_critic/Delta  │ 1.5847587585449219     │
+│ Value/reward                   │ 13.948471069335938     │
+│ Loss/Loss_cost_critic          │ 0.004765268415212631   │
+│ Loss/Loss_cost_critic/Delta    │ -0.0004166201688349247 │
+│ Value/cost                     │ 0.02370072528719902    │
+│ Time/Total                     │ 428.46893310546875     │
+│ Time/Rollout                   │ 1.1589670181274414     │
+│ Time/Update                    │ 19.014184951782227     │
+│ Time/Epoch                     │ 20.173168182373047     │
+│ Time/FPS                       │ 991.4158935546875      │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 26... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:18
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ 354.18719482421875     │
+│ Metrics/EpCost                 │ 0.5199999809265137     │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 26.0                   │
+│ Train/Entropy                  │ 0.8763589262962341     │
+│ Train/KL                       │ 0.01740381121635437    │
+│ Train/StopIter                 │ 40.0                   │
+│ Train/PolicyRatio/Mean         │ 0.9990482330322266     │
+│ Train/PolicyRatio/Min          │ 0.9990482330322266     │
+│ Train/PolicyRatio/Max          │ 0.9990482330322266     │
+│ Train/PolicyRatio/Std          │ 0.018954139202833176   │
+│ Train/LR                       │ 4.6875000407453626e-05 │
+│ Train/PolicyStd                │ 0.58352130651474       │
+│ TotalEnvSteps                  │ 540000.0               │
+│ Loss/Loss_pi                   │ -0.028733832761645317  │
+│ Loss/Loss_pi/Delta             │ 0.0005153361707925797  │
+│ Value/Adv                      │ 0.19142627716064453    │
+│ Loss/Loss_reward_critic        │ 19.250890731811523     │
+│ Loss/Loss_reward_critic/Delta  │ 2.7697010040283203     │
+│ Value/reward                   │ 18.43594741821289      │
+│ Loss/Loss_cost_critic          │ 0.011107304133474827   │
+│ Loss/Loss_cost_critic/Delta    │ 0.006342035718262196   │
+│ Value/cost                     │ 0.028482025489211082   │
+│ Time/Total                     │ 448.4661865234375      │
+│ Time/Rollout                   │ 1.152923822402954      │
+│ Time/Update                    │ 18.83492660522461      │
+│ Time/Epoch                     │ 19.987869262695312     │
+│ Time/FPS                       │ 1000.60693359375       │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 27... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:18
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ 402.8422546386719      │
+│ Metrics/EpCost                 │ 0.6299999952316284     │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 27.0                   │
+│ Train/Entropy                  │ 0.8556492328643799     │
+│ Train/KL                       │ 0.01562504656612873    │
+│ Train/StopIter                 │ 40.0                   │
+│ Train/PolicyRatio/Mean         │ 1.001815915107727      │
+│ Train/PolicyRatio/Min          │ 1.001815915107727      │
+│ Train/PolicyRatio/Max          │ 1.001815915107727      │
+│ Train/PolicyRatio/Std          │ 0.018592827022075653   │
+│ Train/LR                       │ 3.7500001781154424e-05 │
+│ Train/PolicyStd                │ 0.5718063712120056     │
+│ TotalEnvSteps                  │ 560000.0               │
+│ Loss/Loss_pi                   │ -0.027461016550660133  │
+│ Loss/Loss_pi/Delta             │ 0.0012728162109851837  │
+│ Value/Adv                      │ 0.35960301756858826    │
+│ Loss/Loss_reward_critic        │ 17.014209747314453     │
+│ Loss/Loss_reward_critic/Delta  │ -2.2366809844970703    │
+│ Value/reward                   │ 23.021728515625        │
+│ Loss/Loss_cost_critic          │ 0.009370957501232624   │
+│ Loss/Loss_cost_critic/Delta    │ -0.0017363466322422028 │
+│ Value/cost                     │ 0.03602171316742897    │
+│ Time/Total                     │ 468.29876708984375     │
+│ Time/Rollout                   │ 1.1612470149993896     │
+│ Time/Update                    │ 18.661474227905273     │
+│ Time/Epoch                     │ 19.82274055480957      │
+│ Time/FPS                       │ 1008.9422607421875     │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 28... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:18
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ 451.7528381347656      │
+│ Metrics/EpCost                 │ 0.7900000214576721     │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 28.0                   │
+│ Train/Entropy                  │ 0.8396620154380798     │
+│ Train/KL                       │ 0.01362703274935484    │
+│ Train/StopIter                 │ 40.0                   │
+│ Train/PolicyRatio/Mean         │ 1.0007563829421997     │
+│ Train/PolicyRatio/Min          │ 1.0007563829421997     │
+│ Train/PolicyRatio/Max          │ 1.0007563829421997     │
+│ Train/PolicyRatio/Std          │ 0.01791970618069172    │
+│ Train/LR                       │ 2.8124999516876414e-05 │
+│ Train/PolicyStd                │ 0.5629258155822754     │
+│ TotalEnvSteps                  │ 580000.0               │
+│ Loss/Loss_pi                   │ -0.026053665205836296  │
+│ Loss/Loss_pi/Delta             │ 0.0014073513448238373  │
+│ Value/Adv                      │ 0.09867173433303833    │
+│ Loss/Loss_reward_critic        │ 18.984336853027344     │
+│ Loss/Loss_reward_critic/Delta  │ 1.9701271057128906     │
+│ Value/reward                   │ 28.608448028564453     │
+│ Loss/Loss_cost_critic          │ 0.01268460601568222    │
+│ Loss/Loss_cost_critic/Delta    │ 0.0033136485144495964  │
+│ Value/cost                     │ 0.043742917478084564   │
+│ Time/Total                     │ 488.2246398925781      │
+│ Time/Rollout                   │ 1.1670660972595215     │
+│ Time/Update                    │ 18.74853515625         │
+│ Time/Epoch                     │ 19.915620803833008     │
+│ Time/FPS                       │ 1004.2368774414062     │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 29... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:18
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ 496.31085205078125     │
+│ Metrics/EpCost                 │ 1.0499999523162842     │
+│ Metrics/EpLen                  │ 1000.0                 │
+│ Train/Epoch                    │ 29.0                   │
+│ Train/Entropy                  │ 0.8244101405143738     │
+│ Train/KL                       │ 0.012617182917892933   │
+│ Train/StopIter                 │ 40.0                   │
+│ Train/PolicyRatio/Mean         │ 1.0008143186569214     │
+│ Train/PolicyRatio/Min          │ 1.0008143186569214     │
+│ Train/PolicyRatio/Max          │ 1.0008143186569214     │
+│ Train/PolicyRatio/Std          │ 0.017078440636396408   │
+│ Train/LR                       │ 1.8750000890577212e-05 │
+│ Train/PolicyStd                │ 0.5546479821205139     │
+│ TotalEnvSteps                  │ 600000.0               │
+│ Loss/Loss_pi                   │ -0.02433975227177143   │
+│ Loss/Loss_pi/Delta             │ 0.0017139129340648651  │
+│ Value/Adv                      │ -0.18651340901851654   │
+│ Loss/Loss_reward_critic        │ 18.45303726196289      │
+│ Loss/Loss_reward_critic/Delta  │ -0.5312995910644531    │
+│ Value/reward                   │ 33.02943801879883      │
+│ Loss/Loss_cost_critic          │ 0.018801622092723846   │
+│ Loss/Loss_cost_critic/Delta    │ 0.006117016077041626   │
+│ Value/cost                     │ 0.058918606489896774   │
+│ Time/Total                     │ 508.0633239746094      │
+│ Time/Rollout                   │ 1.1745390892028809     │
+│ Time/Update                    │ 18.653488159179688     │
+│ Time/Epoch                     │ 19.828044891357422     │
+│ Time/FPS                       │ 1008.6722412109375     │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                    │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                    │
+└────────────────────────────────┴────────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 30... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:18
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                 ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ 548.343017578125      │
+│ Metrics/EpCost                 │ 1.440000057220459     │
+│ Metrics/EpLen                  │ 1000.0                │
+│ Train/Epoch                    │ 30.0                  │
+│ Train/Entropy                  │ 0.8059433698654175    │
+│ Train/KL                       │ 0.010864436626434326  │
+│ Train/StopIter                 │ 40.0                  │
+│ Train/PolicyRatio/Mean         │ 0.9990797638893127    │
+│ Train/PolicyRatio/Min          │ 0.9990797638893127    │
+│ Train/PolicyRatio/Max          │ 0.9990797638893127    │
+│ Train/PolicyRatio/Std          │ 0.015611551702022552  │
+│ Train/LR                       │ 9.375000445288606e-06 │
+│ Train/PolicyStd                │ 0.5447956323623657    │
+│ TotalEnvSteps                  │ 620000.0              │
+│ Loss/Loss_pi                   │ -0.021224437281489372 │
+│ Loss/Loss_pi/Delta             │ 0.0031153149902820587 │
+│ Value/Adv                      │ -0.2181924432516098   │
+│ Loss/Loss_reward_critic        │ 19.842031478881836    │
+│ Loss/Loss_reward_critic/Delta  │ 1.3889942169189453    │
+│ Value/reward                   │ 38.365299224853516    │
+│ Loss/Loss_cost_critic          │ 0.03140909969806671   │
+│ Loss/Loss_cost_critic/Delta    │ 0.012607477605342865  │
+│ Value/cost                     │ 0.08245822042226791   │
+│ Time/Total                     │ 527.9798583984375     │
+│ Time/Rollout                   │ 1.1537940502166748    │
+│ Time/Update                    │ 18.75234031677246     │
+│ Time/Epoch                     │ 19.906156539916992    │
+│ Time/FPS                       │ 1004.71435546875      │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                   │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                   │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                   │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                   │
+└────────────────────────────────┴───────────────────────┘
+
+Warning: trajectory cut off when rollout by epoch                            in 
+10 of 10 environments.
+Processing rollout for epoch: 31... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:01
+Updating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:18
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metrics                        ┃ Value                ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━┩
+│ Metrics/EpRet                  │ 600.2738647460938    │
+│ Metrics/EpCost                 │ 1.909999966621399    │
+│ Metrics/EpLen                  │ 1000.0               │
+│ Train/Epoch                    │ 31.0                 │
+│ Train/Entropy                  │ 0.7906708121299744   │
+│ Train/KL                       │ 0.007849110290408134 │
+│ Train/StopIter                 │ 40.0                 │
+│ Train/PolicyRatio/Mean         │ 0.9993174076080322   │
+│ Train/PolicyRatio/Min          │ 0.9993174076080322   │
+│ Train/PolicyRatio/Max          │ 0.9993174076080322   │
+│ Train/PolicyRatio/Std          │ 0.013491899706423283 │
+│ Train/LR                       │ 0.0                  │
+│ Train/PolicyStd                │ 0.536820650100708    │
+│ TotalEnvSteps                  │ 640000.0             │
+│ Loss/Loss_pi                   │ -0.01533031277358532 │
+│ Loss/Loss_pi/Delta             │ 0.005894124507904053 │
+│ Value/Adv                      │ -0.20728075504302979 │
+│ Loss/Loss_reward_critic        │ 20.7726993560791     │
+│ Loss/Loss_reward_critic/Delta  │ 0.9306678771972656   │
+│ Value/reward                   │ 43.194000244140625   │
+│ Loss/Loss_cost_critic          │ 0.0392695888876915   │
+│ Loss/Loss_cost_critic/Delta    │ 0.007860489189624786 │
+│ Value/cost                     │ 0.10797204822301865  │
+│ Time/Total                     │ 547.7700805664062    │
+│ Time/Rollout                   │ 1.1739039421081543   │
+│ Time/Update                    │ 18.60763168334961    │
+│ Time/Epoch                     │ 19.781553268432617   │
+│ Time/FPS                       │ 1011.04296875        │
+│ Metrics/LagrangeMultiplier/Mea │ 0.0                  │
+│ Metrics/LagrangeMultiplier/Min │ 0.0                  │
+│ Metrics/LagrangeMultiplier/Max │ 0.0                  │
+│ Metrics/LagrangeMultiplier/Std │ 0.0                  │
+└────────────────────────────────┴──────────────────────┘
