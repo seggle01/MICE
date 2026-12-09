@@ -426,3 +426,8 @@ tags
 [._]*.un~
 
 MISC
+.conda-env/
+.conda-home/
+.conda-pkgs/
+.miniforge/
+.mplconfig/
